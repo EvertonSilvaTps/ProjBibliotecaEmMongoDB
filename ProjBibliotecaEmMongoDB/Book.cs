@@ -23,7 +23,7 @@ public class Book
 
     public override string? ToString()
     {
-        return $"Id: {Id}\nTítulo: {Title}\nId Autor: {AuthorId}\nAno de Publicação: {Year}";
+        return $"   Id: {Id}\n   Título: {Title}\n   Ano de Publicação: {Year}";
     }
 
 }
